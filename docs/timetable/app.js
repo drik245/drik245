@@ -111,7 +111,9 @@ const RAW_ENTRIES = [
   // 1345-1445: EHSS301L Project Management NCB-106
   { slot: 5, day: 3, code: 'EHSS301L', name: 'Project Management', teacher: 'Dr. Laxmi', room: 'NCB-106', type: 'common', batch: 'all' },
   // 1450-1550: EECE311L Analog — Lecture (CA room, single slot)
-  { slot: 6, day: 3, code: 'EECE311L', name: 'Analog & Digital Communications', teacher: 'Prof. Usman', room: '311-N-CA', type: 'common', batch: 'all' },
+  { slot: 6, day: 3, code: 'EECE311L', name: 'Analog & Digital Communications', teacher: 'Prof. Usman', room: '009-N-CA', type: 'common', batch: 'all' },
+  // 1555-1655: CSET381 Applications of AI (Common OE)
+  { slot: 7, day: 3, code: 'CSET381', name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', room: '009-N-CA', type: 'common', tag: 'OE', batch: 'all' },
 
   // ─────────────────────── FRIDAY ───────────────────────
   // 0820-0920 & 0925-1025: EECE460L Embedded — 303-N-LA — LAB (two consecutive slots)
@@ -128,7 +130,8 @@ const RAW_ENTRIES = [
   { slot: 4, day: 4, code: '', name: 'LUNCH', teacher: '', room: '', type: 'lunch', batch: 'all' },
   // 1345-1445: EECE210L Probability
   { slot: 5, day: 4, code: 'EECE210L', name: 'Probability Theory & Stochastic Processes', teacher: 'Dr. Rohan', room: '009-N-CA', type: 'common', batch: 'all' },
-  // 1450-1550: (no class)
+  // 1450-1550: CSET381 Applications of AI (Common OE)
+  { slot: 6, day: 4, code: 'CSET381', name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', room: '009-N-CA', type: 'common', tag: 'OE', batch: 'all' },
 ];
 
 /* ================================================================
@@ -314,6 +317,7 @@ const COURSE_INFO = {
   'EECE366L': { name: 'Introduction to Data Analytics', teacher: 'Dr. Umesh', credits: '3', type: 'spec', spec: 'DataAnalysis' },
   'EEC3041L': { name: 'VLSI Technology', teacher: 'Dr. Mahesh', credits: '3', type: 'spec', spec: 'VLSI' },
   'EECE460L': { name: 'Embedded Systems HW-SW Co-Design', teacher: 'Dr. Ajay', credits: '3', type: 'spec', spec: 'Embedded' },
+  'CSET381': { name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', credits: '3', type: 'common' },
 };
 
 function getPillClass(type) {
