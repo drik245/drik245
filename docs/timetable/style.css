@@ -46,6 +46,10 @@
   --cell-lunch-border: rgba(255, 65, 65, 0.4);
   --cell-lunch-text: #ff9090;
 
+  --cell-oe: rgba(255, 140, 180, 0.12);
+  --cell-oe-border: rgba(255, 140, 180, 0.5);
+  --cell-oe-text: #ff9ec4;
+
   --cell-empty: transparent;
 
   --radius-sm: 8px;
@@ -758,6 +762,7 @@ body {
 .dot-branch { background: var(--cell-branch-text); }
 .dot-spec { background: var(--cell-spec-text); }
 .dot-lab { background: var(--cell-lab-text); }
+.dot-oe { background: var(--cell-oe-text); }
 .dot-lunch { background: var(--cell-lunch-text); }
 
 /* ===============================================
@@ -843,6 +848,11 @@ body {
   border-left: 3px solid var(--cell-lab-text);
 }
 
+.cell-content.type-oe {
+  background: var(--cell-oe);
+  border-left: 3px solid var(--cell-oe-text);
+}
+
 .cell-content.type-lunch {
   background: var(--cell-lunch);
   border-left: 3px solid var(--cell-lunch-text);
@@ -899,6 +909,7 @@ body {
 .tag-lab { background: rgba(255,180,50,0.2); color: var(--cell-lab-text); }
 .tag-spec { background: rgba(180,100,255,0.2); color: var(--cell-spec-text); }
 .tag-branch { background: rgba(80,160,255,0.2); color: var(--cell-branch-text); }
+.tag-oe { background: rgba(255,140,180,0.2); color: var(--cell-oe-text); }
 .tag-tutorial { background: rgba(255,200,50,0.15); color: #ffd680; }
 
 .lunch-label {
@@ -955,6 +966,7 @@ body {
 .course-card.branch::before { background: var(--cell-branch-text); }
 .course-card.spec::before { background: var(--cell-spec-text); }
 .course-card.lab::before { background: var(--cell-lab-text); }
+.course-card.oe::before { background: var(--cell-oe-text); }
 
 .course-card:hover {
   border-color: var(--border-hover);
@@ -1000,6 +1012,7 @@ body {
 .pill-branch { background: rgba(80,160,255,0.15); color: var(--cell-branch-text); border: 1px solid rgba(80,160,255,0.3); }
 .pill-spec { background: rgba(180,100,255,0.15); color: var(--cell-spec-text); border: 1px solid rgba(180,100,255,0.3); }
 .pill-lab { background: rgba(255,180,50,0.15); color: var(--cell-lab-text); border: 1px solid rgba(255,180,50,0.3); }
+.pill-oe { background: rgba(255,140,180,0.15); color: var(--cell-oe-text); border: 1px solid rgba(255,140,180,0.3); }
 
 /* ===============================================
    PRINT STYLES
@@ -1083,6 +1096,7 @@ body {
   .cell-content.type-branch  { border-left: 3px solid #3b82f6 !important; background: #eff6ff !important; }
   .cell-content.type-spec    { border-left: 3px solid #9b7aff !important; background: #f5f0ff !important; }
   .cell-content.type-lab     { border-left: 3px solid #f59e0b !important; background: #fffbeb !important; }
+  .cell-content.type-oe      { border-left: 3px solid #e8729a !important; background: #fdf2f7 !important; }
   .cell-content.type-lunch   { border-left: 3px solid #ef4444 !important; background: #fef2f2 !important; }
 
   .cell-code    { color: #111 !important; font-size: 0.65rem !important; font-weight: 700 !important; }

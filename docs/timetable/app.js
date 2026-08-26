@@ -113,7 +113,7 @@ const RAW_ENTRIES = [
   // 1450-1550: EECE311L Analog — Lecture (CA room, single slot)
   { slot: 6, day: 3, code: 'EECE311L', name: 'Analog & Digital Communications', teacher: 'Prof. Usman', room: '009-N-CA', type: 'common', batch: 'all' },
   // 1555-1655: CSET381 Applications of AI (Common OE)
-  { slot: 7, day: 3, code: 'CSET381', name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', room: '009-N-CA', type: 'common', tag: 'OE', batch: 'all' },
+  { slot: 7, day: 3, code: 'CSET381', name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', room: '009-N-CA', type: 'oe', batch: 'all' },
 
   // ─────────────────────── FRIDAY ───────────────────────
   // 0820-0920 & 0925-1025: EECE460L Embedded — 303-N-LA — LAB (two consecutive slots)
@@ -131,7 +131,7 @@ const RAW_ENTRIES = [
   // 1345-1445: EECE210L Probability
   { slot: 5, day: 4, code: 'EECE210L', name: 'Probability Theory & Stochastic Processes', teacher: 'Dr. Rohan', room: '009-N-CA', type: 'common', batch: 'all' },
   // 1450-1550: CSET381 Applications of AI (Common OE)
-  { slot: 6, day: 4, code: 'CSET381', name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', room: '009-N-CA', type: 'common', tag: 'OE', batch: 'all' },
+  { slot: 6, day: 4, code: 'CSET381', name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', room: '009-N-CA', type: 'oe', batch: 'all' },
 ];
 
 /* ================================================================
@@ -234,6 +234,7 @@ function buildGrid(filteredEntries) {
 function cellTypeClass(type) {
   if (type === 'lunch') return 'type-lunch';
   if (type === 'common') return 'type-common';
+  if (type === 'oe') return 'type-oe';
   if (type === 'ECE' || type === 'EEC') return 'type-branch';
   if (type === 'spec') return 'type-spec';
   return 'type-empty';
@@ -241,6 +242,7 @@ function cellTypeClass(type) {
 
 function tagClass(type) {
   if (type === 'common') return 'tag-common';
+  if (type === 'oe') return 'tag-oe';
   if (type === 'ECE' || type === 'EEC') return 'tag-branch';
   if (type === 'spec') return 'tag-spec';
   return '';
@@ -262,7 +264,7 @@ function renderCell(entries) {
   return entries.map(e => {
     const typeClass = cellTypeClass(e.type);
     const tClass = tagClass(e.type);
-    const tagLabel = e.tag || (e.type === 'ECE' ? 'ECE' : e.type === 'EEC' ? 'EEC' : e.type === 'spec' ? e.spec : e.type === 'common' ? 'Common' : '');
+    const tagLabel = e.type === 'oe' ? 'Optional Elective' : e.tag || (e.type === 'ECE' ? 'ECE' : e.type === 'EEC' ? 'EEC' : e.type === 'spec' ? e.spec : e.type === 'common' ? 'Common' : '');
     return `
       <div class="cell-content ${typeClass}">
         <span class="cell-code">${e.code}</span>
@@ -317,11 +319,12 @@ const COURSE_INFO = {
   'EECE366L': { name: 'Introduction to Data Analytics', teacher: 'Dr. Umesh', credits: '3', type: 'spec', spec: 'DataAnalysis' },
   'EEC3041L': { name: 'VLSI Technology', teacher: 'Dr. Mahesh', credits: '3', type: 'spec', spec: 'VLSI' },
   'EECE460L': { name: 'Embedded Systems HW-SW Co-Design', teacher: 'Dr. Ajay', credits: '3', type: 'spec', spec: 'Embedded' },
-  'CSET381': { name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', credits: '3', type: 'common' },
+  'CSET381': { name: 'Applications of AI', teacher: 'Dr. Kimmi Gupta', credits: '3', type: 'oe' },
 };
 
 function getPillClass(type) {
   if (type === 'common') return 'pill-common';
+  if (type === 'oe') return 'pill-oe';
   if (type === 'ECE' || type === 'EEC') return 'pill-branch';
   if (type === 'spec') return 'pill-spec';
   return 'pill-common';
@@ -329,6 +332,7 @@ function getPillClass(type) {
 
 function getCardClass(type) {
   if (type === 'common') return 'common';
+  if (type === 'oe') return 'oe';
   if (type === 'ECE' || type === 'EEC') return 'branch';
   if (type === 'spec') return 'spec';
   return 'common';
@@ -350,6 +354,7 @@ function renderCourseSummary(student) {
 
     const typeLabel =
       info.type === 'common' ? 'Common' :
+      info.type === 'oe' ? 'Optional Elective' :
       info.type === 'ECE' ? 'ECE Only' :
       info.type === 'EEC' ? 'EEC Only' :
       info.spec === 'VLSI' ? '💎 VLSI Elective' :
@@ -358,6 +363,7 @@ function renderCourseSummary(student) {
 
     const icon =
       info.type === 'common' ? '📚' :
+      info.type === 'oe' ? '🤖' :
       info.type === 'ECE' ? '⚡' :
       info.type === 'EEC' ? '🔌' :
       info.type === 'spec' ? '🎯' : '📘';
