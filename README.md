@@ -1,12 +1,9 @@
 <!-- About Me Section -->
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> About Me
+# Hi, I’m Drik Paul 👋
 
+I build hardware and software for projects ranging from a four-voice synthesizer to a simulated ambulance that follows road signs. I study Electronics and Communication Engineering at Bennett University in India and lead outreach for its Optica Student Chapter.
 
-```yaml
-Name: Drik Paul
-Location: India
-Education: B.Tech ECE
-```
+**[Explore my portfolio at drik.page](https://drik.page/)** · [Projects](https://www.drik.page/#work) · [Skills](https://www.drik.page/#skills) · [Email me](mailto:drikpaul202@gmail.com)
 
 ---
 
@@ -64,36 +61,44 @@ Education: B.Tech ECE
 
 <!-- Featured Projects -->
 ## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="30"> Featured Projects
-### 🚀 Project Highlights
 
 | Project | Description | Tech Stack |
-|:-------:|:-----------:|:----------:|
-| 🌾 **AgroSmart** | Smart irrigation & crop health monitoring system | ESP32, Sensors, C++ |
-| 🎹 **FPGA Sound Synth** | Digital Synthesizer (Korg Minilogue XD Clone) | Verilog, Vivado, MATLAB, Simulink |
-| 🔐 **BLE Encryption** | FIDO2 protocol implementation with BLE & user presence | BLE, Embedded C |
-| 🔊 **ESP32 Spatial Audio** | 3D spatial audio processing on ESP32 | ESP32, C++, DSP |
-| 🟩 **Matrix Display Driver** | MicroPython library for 8x8 LED matrix displays | MicroPython, Embedded |
-| ⚡ **V4K Shrike** | Ready-to-use IoT projects for Shrike-Lite/ShrikeFi | C++, IoT, ESP32 |
-| 🚗 **LPC1768 CAN Driver** | CAN bus driver for NXP LPC1768 microcontroller | C, CAN Bus, Embedded |
+|:---|:---|:---|
+| 🔐 **BLE Encryption** | A passwordless FIDO2 token that uses a physical button to verify user presence over Bluetooth Low Energy. [Details](https://www.drik.page/work/ble-encryption/) | BLE, Embedded C, FIDO2 |
+| ⚡ **V4K Shrike (Vicharak)** | Wiring guides and code examples for 51 projects on Vicharak’s Shrike Lite and Shrike Fi boards. [Details](https://www.drik.page/work/v4k-shrike/) · [GitHub](https://github.com/drik245/v4k_shrike) | C++, MicroPython, ESP32-S3, RP2040 |
+| 🟩 **Matrix Display Driver** | A MicroPython library for scrolling text and adjusting brightness on an 8×8 LED matrix. [Details](https://www.drik.page/work/matrix-display-driver/) · [GitHub](https://github.com/drik245/matrix_display_driver) | MicroPython, Embedded |
+| 🔊 **ESP32 Spatial Audio** | Real-time audio processing that makes sounds appear to come from different directions. [Details](https://www.drik.page/work/esp32-spatial-audio/) · [GitHub](https://github.com/drik245/ESP32_Spatial_Audio) | ESP32, C++, DSP |
+| 🎹 **FPGA Sound Synth** | A C++ prototype for a four-voice FPGA synthesizer inspired by the Korg Minilogue XD. [Details](https://www.drik.page/work/fpga-sound-synth/) · [GitHub](https://github.com/drik245/FPGASoundSynth) | C++, Verilog, Vivado, MATLAB, Simulink |
+| 🌾 **AgroSmart** | An ESP32 controller that switches irrigation pumps based on soil moisture and sends sensor readings to Firebase. [Details](https://www.drik.page/work/agrosmart/) · [GitHub](https://github.com/drik245/Verdant_SIH) | ESP32, Sensors, C++ |
+| 🚗 **LPC1768 CAN Driver** | A CAN bus driver in C with a 16-entry message queue for the LPC1768 microcontroller. [Details](https://www.drik.page/work/lpc1768-can-driver/) · [GitHub](https://github.com/drik245/LPC1768-CAN-Driver) | C, CAN bus, Embedded |
+| 🚁 **Project ASCEND** | An autonomous quadcopter built for IRoC with a Pixhawk flight controller and PX4 firmware. [Details](https://www.drik.page/work/ascend/) | Pixhawk 2.4.8, PX4, Telemetry |
+| 🧠 **Bharat AI** | An ARM SoC Challenge project that splits AI inference between an ARM processor and FPGA logic. [Details](https://www.drik.page/work/bharat-ai/) | Zynq-7000, ARM Cortex-A9, FPGA, AXI |
 
+<!-- Other Projects -->
+### Other projects
+
+- [**nineEleven**](https://github.com/drik245/nineEleven) — A coin-operated candy vending machine built with MicroPython on Shrike Fi. It also accepts orders from a Three.js dashboard through Firebase.
 
 ---
 
 <!-- Achievements Section -->
-## 🏆 Achievements & Experience
+## 🏆 Achievements
 
-<div align="center">
+| Event | Year | Result |
+|:---|:---|:---|
+| 🏆 **[NXP Cup 2026](https://github.com/drik245/VaahanX_NXP_Cup)** | 2026 | Our team was selected for the **top 100** out of **4,000+ teams** with VaahanX, a simulated ambulance buggy using ROS 2, camera data and LiDAR. |
+| 🏆 **Smart India Hackathon** | 2025 | AgroSmart ranked **14th out of 600 teams** in Bennett University’s internal selection rounds. |
+| 🚀 **IIT Roorkee E-Summit** | 2025 | Represented Bennett University and pitched project ideas. |
 
-| 🎯 Achievement | 📅 Year | 📝 Details |
-|:-------------:|:-------:|:----------:|
-| 👑 **Vice-President** | Jan 2026-Present | Leading Resonance (Electronics Student Club) at Bennett University |
-| 🏆 **SIH 2025 Finalist** | 2025 | Ranked **14 out of 600** teams in internal rounds |
-| 🚀 **IIT Roorkee E-Summit** | 2025 | Participated in premier entrepreneurship summit |
-| 👑 **Technical Head** | 2024-Dec 2025 | Led tech initiatives at Resonance (Electronics Student Club) |
-| 💼 **Customer Service Delight** | Dec 2024-Apr 2025 | Dose Inc. |
-| 📣 **Outreach Programs** | 2024-Present | Conducted multiple university outreach events |
+## 💼 Experience
 
-</div>
+| Role | Dates | Work |
+|:---|:---|:---|
+| **Outreach Head** | Present | Lead outreach for the Optica Student Chapter at Bennett University. |
+| **Vice-President** | Jan 2026 – Sep 2026 | Coordinated 5+ project teams at Resonance, Bennett University’s electronics club, and mentored 15+ members. |
+| **Outreach Programs** | 2024 – Present | Ran university outreach programs for 150+ community members. |
+| **Technical Head** | 2024 – Dec 2025 | Led 15+ developers and engineers at Resonance and ran 8+ workshops on embedded systems, PCB design and IoT. |
+| **Customer Service Delight** | Dec 2024 – Apr 2025 | Resolved 50+ customer queries per week at Dose Inc. |
 
 ---
 
@@ -105,13 +110,13 @@ Education: B.Tech ECE
    🏛️ Bennett University, Greater Noida
    📅 2024 - 2028 (Ongoing)
    
-📜 12th Standard (PCM + Physical Education)
+📜 12th Standard (CBSE, Physics, Chemistry, Mathematics, English and Physical Education)
    🏫 St. Francis School, Indirapuram
-   📅 2023 - 2024 | Score: 75%
+   📅 2023 - 2024
    
-📜 10th Standard
+📜 10th Standard (CBSE)
    🏫 St. Francis School, Indirapuram  
-   📅 2021 - 2022 | Score: 94%
+   📅 2021 - 2022
 ```
 
 ---
@@ -121,8 +126,8 @@ Education: B.Tech ECE
 
 <div align="center">
   
-<a href="mailto:drik@tuta.io">
-  <img src="https://img.shields.io/badge/Email-drik%40tuta.io-EA4335?style=for-the-badge&logo=tutanota&logoColor=white"/>
+<a href="mailto:drikpaul202@gmail.com">
+  <img alt="Email drikpaul202@gmail.com" src="https://img.shields.io/badge/Email-drikpaul202%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/drik245">
   <img src="https://img.shields.io/badge/GitHub-drik245-181717?style=for-the-badge&logo=github&logoColor=white"/>
